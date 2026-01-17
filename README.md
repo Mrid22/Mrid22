@@ -10,7 +10,7 @@
 
 [Coolest website on the planet (contact me for an invite code) ](https://www.riseup.net)
 
-[Self Hosted Git incase I piss off Microsoft too hard](https://git.shmanju.org)
+[Self Hosted Git (mirror)](https://git.shmanju.org)
 
 <!---
 Mrid22/Mrid22 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
