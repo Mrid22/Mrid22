@@ -3,7 +3,7 @@
 - 👀 FOSS and Privacy Advocate, NEVER let the big tech companies control you, they're only here for profit, remember that.
 - 🌱 I’m currently learning web developement and nix/nixos
 - 📫 How to reach me: [Proton Email](mailto:mridul16381@proton.me), [Matrix](https://matrix.to/#/@mridulagarwal:matrix.org)
-- 😄 Pronouns: whatever, as long as I can tell you're trying to talk to me
+- 😄 Pronouns: they/he
 - ⚡ Fun fact: Google alone has had around 3 data breaches in the last decade, and they expect me to trust them with my data
 
 #  |-/
