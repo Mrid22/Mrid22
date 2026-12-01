@@ -4,11 +4,6 @@
 - 🌱 I’m currently learning web developement and nix/nixos
 - 📫 How to reach me: [Proton Email](mailto:mridul16381@proton.me), [Matrix](https://matrix.to/#/@mridulagarwal:matrix.org)
 - 😄 Pronouns: they/he
-- ⚡ Fun fact: Google alone has had around 3 data breaches in the last decade, and they expect me to trust them with my data
-
-#  |-/
-
-[Self Hosted Git (mirror)](https://git.shmanju.org)
 
 <!---
 Mrid22/Mrid22 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
